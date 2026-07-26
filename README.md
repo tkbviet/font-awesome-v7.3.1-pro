@@ -1,4 +1,4 @@
-# 7.3.1
+# Font Awesome 7.3.1 Pro
 
 ## ADDED
 
